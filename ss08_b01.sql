@@ -5,12 +5,6 @@ create table order_detail(
 	quantity int,
 	unit_price numeric
 );
-Viết một Stored Procedure có tên calculate_order_total(order_id_input INT, OUT total NUMERIC)
-	Tham số order_id_input: mã đơn hàng cần tính
-	Tham số total: tổng giá trị đơn hàng
-Trong Procedure:
-	Viết câu lệnh tính tổng tiền theo order_id
-Gọi Procedure để kiểm tra hoạt động với một order_id cụ thể
 --1
 create or replace Procedure calculate_order_total(
 	in order_id_input int,--mã đơn hàng cần tính
